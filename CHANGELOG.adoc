@@ -36,6 +36,9 @@ https://semver.org/spec/v2.0.0.html[Semantic Versioning].
 
 ==== Changed
 
+* The deed's `:coordination` is now `nextgen-particularity`, the
+  trope-particularity family's coordination and overview repository; it was
+  `trope-checker`, a sibling.
 * The repository is now documentation only. The inherited RSR template
   scaffolding (ABI/FFI seam, proof stubs, container and build trees, template
   docs, 19 template workflows) is removed. The authored vocabulary, trainer,
