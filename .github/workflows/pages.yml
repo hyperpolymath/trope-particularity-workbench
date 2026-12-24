@@ -30,7 +30,7 @@ jobs:
           cp assets/particularity-trainer.html _site/index.html
           cp assets/trope-particularity-map.svg _site/trope-particularity-map.svg
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: '_site'
   deploy:
