@@ -8,3 +8,14 @@ Theory write-ups on the computational side of trope-particularity.
   features as tropes (abstract particulars), and the estate's nine loss/deception
   effects as names for known network pathologies (superposition, polysemanticity, the
   binding problem). Framed as research directions and hypotheses, not results.
+
+== Where this is heading (2026-12-31)
+
+The position paper reads compresence as the binding problem. A dated statement of
+direction in Mathesis takes the next step as a conjecture: compresence as the fibre
+of the map from property-instances to their bearer, and dependence between tropes
+written with dependent types. It lists the weaknesses already known, among them that
+the bearer map takes the object as given, and the prior work on fibre bundles and
+disentangled representations.
+
+https://github.com/hyperpolymath/mathesis/blob/main/docs/proposals/lost-routes-1231/README.adoc[Lost routes: a statement of direction]
